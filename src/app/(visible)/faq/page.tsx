@@ -1,3 +1,4 @@
+import FAQ from '@/features/FAQ/FAQ';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -5,6 +6,6 @@ export const metadata: Metadata = {
 	description: 'FAQ.',
 };
 
-export default function FAQ() {
-	return <>FAQ</>;
+export default function FAQPage() {
+	return <FAQ />;
 }
