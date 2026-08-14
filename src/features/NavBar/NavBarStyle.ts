@@ -41,6 +41,10 @@ export const NavbarLayout = styled.header<{ $isOpen: boolean }>`
 		&:hover {
 			color: #f8fafc;
 		}
+
+		&.active {
+			text-decoration: underline;
+		}
 	}
 
 	.hamburger-btn {

@@ -5,8 +5,10 @@ import { NavbarLayout } from './NavBarStyle';
 import Link from 'next/link';
 import Image from 'next/image';
 import { APP_LOGO } from '../../../public/path/asset-paths';
+import { usePathname } from 'next/navigation';
 
 const Navbar = () => {
+	const pathname = usePathname();
 	const [isOpen, setIsOpen] = useState(false);
 
 	const toggleMenu = () => setIsOpen(!isOpen);
@@ -36,7 +38,11 @@ const Navbar = () => {
 
 			<nav className="desktop-menu">
 				{navigationItems.map((item) => (
-					<a key={item.label} href={item.href} className="nav-link">
+					<a
+						key={item.label}
+						href={item.href}
+						className={`nav-link ${pathname === item.href ? 'active' : ''}`}
+					>
 						{item.label}
 					</a>
 				))}
