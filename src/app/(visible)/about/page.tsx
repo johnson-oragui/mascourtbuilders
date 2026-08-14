@@ -1,3 +1,4 @@
+import AboutUs from '@/features/AboutUs/AboutUs';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -5,6 +6,6 @@ export const metadata: Metadata = {
 	description: 'About Us.',
 };
 
-export default function AboutUs() {
-	return <>About Us</>;
+export default function AboutUsPage() {
+	return <AboutUs />;
 }
