@@ -128,6 +128,12 @@ export const FooterStyle = styled.footer`
 		line-height: 1.7;
 	}
 
+	a {
+		&.active {
+			text-decoration: underline;
+		}
+	}
+
 	.footer_column a:hover {
 		color: #f59e0b;
 		padding-left: 8px;

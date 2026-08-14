@@ -10,8 +10,10 @@ import {
 	FaEnvelope,
 	FaMapMarkerAlt,
 } from 'react-icons/fa';
+import { usePathname } from 'next/navigation';
 
 const Footer = () => {
+	const pathname = usePathname();
 	const year = new Date().getFullYear();
 
 	return (
@@ -45,11 +47,39 @@ const Footer = () => {
 					<div className="footer_column">
 						<h3>Quick Links</h3>
 
-						<Link href="/">Home</Link>
-						<Link href="/about">About Us</Link>
-						<Link href="/services">Services</Link>
-						<Link href="/projects">Projects</Link>
-						<Link href="/contact">Contact</Link>
+						<Link className={`${pathname === '/' ? 'active' : ''}`} href="/">
+							Home
+						</Link>
+						<Link
+							className={`${pathname === '/about' ? 'active' : ''}`}
+							href="/about"
+						>
+							About Us
+						</Link>
+						<Link
+							className={`${pathname === '/projects' ? 'active' : ''}`}
+							href="/#projects"
+						>
+							Projects
+						</Link>
+						<Link
+							className={`${pathname === '/contact' ? 'active' : ''}`}
+							href="/contact"
+						>
+							Contact
+						</Link>
+						<Link
+							className={`${pathname === '/privacy' ? 'active' : ''}`}
+							href="/privacy"
+						>
+							Privacy
+						</Link>
+						<Link
+							className={`${pathname === '/terms' ? 'active' : ''}`}
+							href="/terms"
+						>
+							Terms
+						</Link>
 					</div>
 
 					<div className="footer_column">
