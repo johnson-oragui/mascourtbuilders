@@ -5,8 +5,11 @@ import { FaArrowRight } from 'react-icons/fa';
 import { MdEngineering } from 'react-icons/md';
 import { HeroSectionStyle } from './HeroSectionStyle';
 import { APP_LOGO } from '../../../../public/path/asset-paths';
+import { useRouter } from 'next/navigation';
 
 const HeroSection = () => {
+	const router = useRouter();
+
 	return (
 		<HeroSectionStyle>
 			<div className="overlay" />
@@ -32,12 +35,20 @@ const HeroSection = () => {
 					</p>
 
 					<div className="buttons">
-						<button className="primary_btn">
+						<button
+							className="primary_btn"
+							onClick={() => router.push('/contact')}
+						>
 							Get Started
 							<FaArrowRight />
 						</button>
 
-						<button className="secondary_btn">View Projects</button>
+						<button
+							className="secondary_btn"
+							onClick={() => router.push('/#projects')}
+						>
+							View Projects
+						</button>
 					</div>
 
 					<div className="stats">
@@ -47,7 +58,7 @@ const HeroSection = () => {
 						</div>
 
 						<div className="stat">
-							<h2>15+</h2>
+							<h2>10+</h2>
 							<span>Years Experience</span>
 						</div>
 
@@ -69,7 +80,7 @@ const HeroSection = () => {
 						/>
 
 						<div className="experience_badge">
-							<h3>15+</h3>
+							<h3>10+</h3>
 							<span>Years of Excellence</span>
 						</div>
 
