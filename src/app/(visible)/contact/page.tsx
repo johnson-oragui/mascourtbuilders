@@ -1,3 +1,4 @@
+import ContactUs from '@/features/ContactUs/ContactUs';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -5,6 +6,6 @@ export const metadata: Metadata = {
 	description: 'Contact Us.',
 };
 
-export default function ContactUs() {
-	return <>Contact</>;
+export default function ContactUsPage() {
+	return <ContactUs />;
 }
