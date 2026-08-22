@@ -127,8 +127,6 @@ export const TermsStyle = styled.div`
 	}
 
 	@media (max-width: 768px) {
-		margin-top: 2rem;
-
 		.container {
 			padding: 1.5rem 1rem 3rem;
 		}

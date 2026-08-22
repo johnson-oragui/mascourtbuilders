@@ -8,6 +8,7 @@ export const ProjectsStyle = styled.div`
 	background: linear-gradient(135deg, #0b0f19 0%, #0f172a 60%, #1c100b 100%);
 	min-height: 100vh;
 	padding: 4rem 1.5rem;
+	margin-top: 4rem;
 
 	.container {
 		max-width: 1100px;
