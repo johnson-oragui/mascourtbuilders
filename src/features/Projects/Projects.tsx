@@ -14,7 +14,7 @@ const Projects = ({ query }: { query: string }) => {
 		<ProjectsStyle>
 			<div className="container">
 				<nav className="breadcrumb">
-					<Link href="/" className="back-link">
+					<Link href="/#projects" className="back-link">
 						← Back to All Projects
 					</Link>
 				</nav>
