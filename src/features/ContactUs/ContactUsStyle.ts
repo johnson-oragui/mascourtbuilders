@@ -9,6 +9,11 @@ export const ContactUsStyle = styled.div`
 	min-height: 100vh;
 	margin-top: 4rem;
 
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+
 	.container {
 		max-width: 1100px;
 		margin: 0 auto;
@@ -37,13 +42,16 @@ export const ContactUsStyle = styled.div`
 	}
 
 	.contact-grid {
-		display: grid;
-		grid-template-columns: 1fr 1.3fr;
-		gap: 2rem;
+		// display: grid;
+		// grid-template-columns: 1fr 1.3fr;
+		// gap: 2rem;
 
-		@media (max-width: 868px) {
-			grid-template-columns: 1fr;
-		}
+		// @media (max-width: 868px) {
+		// 	grid-template-columns: 1fr;
+		// }
+		display: flex;
+		align-items: center;
+		justify-content: center;
 	}
 
 	.info-card {
@@ -52,6 +60,10 @@ export const ContactUsStyle = styled.div`
 		border-radius: 12px;
 		border: 1px solid rgba(249, 115, 22, 0.2);
 		box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+
+		display: flex;
+		flex-direction: column;
+		align-items: center;
 
 		h2 {
 			font-size: 1.6rem;
@@ -69,13 +81,21 @@ export const ContactUsStyle = styled.div`
 	.info-list {
 		display: flex;
 		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+
 		gap: 1.5rem;
+		width: 100%;
 	}
 
 	.info-item {
 		display: flex;
 		align-items: flex-start;
+		align-items: center;
+		justify-content: center;
+
 		gap: 1rem;
+		width: 100%;
 
 		.icon {
 			font-size: 1.25rem;
