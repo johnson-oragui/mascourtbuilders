@@ -1,9 +1,9 @@
-'use client';
+"use client";
 
-import Link from 'next/link';
-import { ProjectsStyle } from './ProjectsStyle';
-import Image from 'next/image';
-import { projectsDetailMap } from './data';
+import Link from "next/link";
+import { ProjectsStyle } from "./ProjectsStyle";
+import Image from "next/image";
+import { projectsDetailMap } from "./data";
 
 const Projects = ({ query }: { query: string }) => {
 	const project = projectsDetailMap[query];
@@ -14,7 +14,10 @@ const Projects = ({ query }: { query: string }) => {
 		<ProjectsStyle>
 			<div className="container">
 				<nav className="breadcrumb">
-					<Link href="/#projects" className="back-link">
+					<Link
+						href="/#projects"
+						className="back-link"
+					>
 						← Back to All Projects
 					</Link>
 				</nav>
@@ -72,7 +75,10 @@ const Projects = ({ query }: { query: string }) => {
 									/>
 								</div>
 								{project.galleryImages.map((img, index) => (
-									<div key={index} className="gallery-item">
+									<div
+										key={index}
+										className="gallery-item"
+									>
 										<Image
 											width={500}
 											height={400}
@@ -127,7 +133,10 @@ const Projects = ({ query }: { query: string }) => {
 
 							<div className="cta-box">
 								<p>Have a similar civil engineering or development project?</p>
-								<Link href="/contact" className="contact-btn">
+								<Link
+									href="/contact"
+									className="contact-btn"
+								>
 									Consult With Us
 								</Link>
 							</div>
