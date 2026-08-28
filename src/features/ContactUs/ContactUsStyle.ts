@@ -1,9 +1,9 @@
-'use client';
+"use client";
 
-import styled from 'styled-components';
+import styled from "styled-components";
 
 export const ContactUsStyle = styled.div`
-	font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+	font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 	color: #f8fafc;
 	background: linear-gradient(135deg, #0b0f19 0%, #0f172a 60%, #1c100b 100%);
 	min-height: 100vh;
@@ -211,8 +211,6 @@ export const ContactUsStyle = styled.div`
 	}
 
 	@media (max-width: 768px) {
-		margin-top: 2rem;
-
 		.container {
 			padding: 1.5rem 1rem;
 		}
