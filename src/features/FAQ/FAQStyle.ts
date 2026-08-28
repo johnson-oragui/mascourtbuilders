@@ -1,9 +1,9 @@
-'use client';
+"use client";
 
-import styled from 'styled-components';
+import styled from "styled-components";
 
 export const FAQStyle = styled.div`
-	font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+	font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 	color: #f8fafc;
 	background: linear-gradient(135deg, #0b0f19 0%, #0f172a 60%, #1c100b 100%);
 	min-height: 100vh;
@@ -62,7 +62,6 @@ export const FAQStyle = styled.div`
 		padding: 2rem 1.5rem 4rem;
 	}
 
-	/* Category Filter Tabs */
 	.category-tabs {
 		display: flex;
 		flex-wrap: wrap;
@@ -211,8 +210,6 @@ export const FAQStyle = styled.div`
 	}
 
 	@media (max-width: 768px) {
-		margin-top: 2rem;
-
 		.hero-title {
 			font-size: 2rem;
 		}
